@@ -1,0 +1,6 @@
+{
+  "name": "空间四子棋 (Space Connect 4)",
+  "description": "A 5x5x5 3D four-in-a-row puzzle game inspired by GiiKER, featuring smooth animations, glass-like frosted pieces, a 2D layer-slice view, and dynamic X-ray top-down camera views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
